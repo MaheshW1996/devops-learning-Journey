@@ -38,7 +38,7 @@ Organizations adopt DevOps to solve software delivery challenges.
 
 ## Topic 3: DevOps Lifecycle
 
-![DevOps Lifecycle](./devops-lifecycle.png)
+![DevOps Lifecycle](./Devops%20lifecycle.png)
 
 The DevOps lifecycle represents a continuous process of planning, development, testing, deployment, operations, monitoring, and feedback.
 
