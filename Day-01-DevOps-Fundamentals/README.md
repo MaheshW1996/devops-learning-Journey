@@ -38,18 +38,12 @@ Organizations adopt DevOps to solve software delivery challenges.
 
 ## Topic 3: DevOps Lifecycle
 
-The DevOps lifecycle consists of eight continuous stages.
+![DevOps Lifecycle](./devops-lifecycle.png)
 
-```mermaid
-flowchart LR
-    A[Plan] --> B[Code]
-    B --> C[Build]
-    C --> D[Test]
-    D --> E[Release]
-    E --> F[Deploy]
-    F --> G[Operate]
-    G --> H[Monitor]
-    H --> A
+The DevOps lifecycle represents a continuous process of
+planning, development, testing, deployment, operations,
+monitoring, and feedback.
+
 ```
 
 ### DevOps Lifecycle Stages
